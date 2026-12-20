@@ -1,0 +1,9 @@
+@font-face{font-family:Bungee;src:url(fonts/bungee-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Chakra Petch";src:url(fonts/chakra-petch-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Chakra Petch";src:url(fonts/chakra-petch-700.woff2) format("woff2");font-weight:700;font-display:swap}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#070312;overflow:hidden}
+body{display:grid;place-items:center;font-family:"Chakra Petch",system-ui,sans-serif}
+#stage{position:relative;width:min(100vw,177.78vh);aspect-ratio:16/9;background:#120826;box-shadow:0 0 90px #ff2e8855}
+canvas{display:block;width:100%;height:100%;cursor:crosshair;touch-action:none}
+#sr-status{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
